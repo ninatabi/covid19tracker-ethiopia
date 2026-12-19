@@ -41,7 +41,7 @@ library(RColorBrewer)
 ### DATA PROCESSING ###
 
 # download WHO COVID-19 global data
-url <- "https://covid19.who.int/WHO-COVID-19-global-data.csv"
+url <- "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-daily-data.csv"
 dest_file <- "data/dailydata.csv"
 download.file(url, destfile=dest_file)
 
