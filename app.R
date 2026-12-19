@@ -41,9 +41,9 @@ library(RColorBrewer)
 ### DATA PROCESSING ###
 
 # download WHO COVID-19 global data
-url <- "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-daily-data.csv"
-dest_file <- "data/dailydata.csv"
-download.file(url, destfile=dest_file)
+#url <- "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-daily-data.csv"
+#dest_file <- "data/dailydata.csv"
+#download.file(url, destfile=dest_file)
 
 
 # import  data and extract regional and ethiopia data
